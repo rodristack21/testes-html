@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Teste de HTML</title>
+    
+</head>
+<body>
+    <header>
+        <h1>Formulário de Cadastro</h1>
+    </header>
+
+    <section>
+        <form action="" method="get">
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                <label for="nome">Nome:</label>
+                <input id="nome" type="text" name="userName" required>
+                <br>
+                <label for="idade">Idade:</label>
+                <input id="idade" type="number" name="idade" min="18" required>
+                <br>
+                <label for="adress">Endereço:</label>
+                <input id="adress" type="text" name="endereco" required>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Redes Sociais</legend>
+                <p>Possui Redes Sociais?</p>
+                <input id="sim" type="radio" name="redeSocial" value="sim">
+                <label for="sim">Sim</label>
+                <input id="nao" type="radio" name="redeSocial" value="nao">
+                <label for="nao">Não</label>
+                <br>
+                <br>
+                <p>Se sim, quais?</p>
+                <label for="facebook">Facebook</label>
+                <input id="facebook" type="checkbox" name="socials" value="facebook">
+                <br>
+                <label for="instagram">Instagram</label>
+                <input id="instagram" type="checkbox" name="socials" value="instagram">
+                <br>
+                <label for="tiktok">TikTok</label>
+                <input id="tiktok" type="checkbox" name="socials" value="tiktok">
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Avaliação</legend>
+                <label for="avaliacao">Como você avalia nosso serviço?</label>
+                <select id="avaliacao" name="avaliaUser">
+                    <option value="not-informed">Avalie aqui o nosso serviço...</option>
+                    <option value="pessimo">Péssimo</option>
+                    <option value="ruim">Ruim</option>
+                    <option value="regular">Regular</option>
+                    <option value="bom">Bom</option>
+                    <option value="excelente">Excelente</option>
+                </select>        
+            </fieldset>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+    </section>
+</body>
+</html>

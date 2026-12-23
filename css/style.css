@@ -1,0 +1,37 @@
+*{ /*Para traçar configurações globais ou resetar a configuração no CSS, o uso do "*" é OBRIGATÓRIO!*/
+    margin: 0px 0px;
+    padding: 0;
+}
+
+body{
+    background-color: #f9fbfd;
+    color: #000000;
+}
+
+header{
+    margin: 10px 0 0 0;
+    text-align: center;
+}
+
+legend{
+    margin: 10px 0 10px 30px;
+    padding: 0 0 0 0;
+}
+
+label{
+    margin: 0 0 0 30px;
+}
+
+p{
+    margin: 0 0 0 30px;
+}
+
+input[type="radio"]{
+    margin-left: 30px;
+    margin-right: -25px;
+}
+
+button{
+    margin-top: 30px;
+    margin-left: 230px
+}
